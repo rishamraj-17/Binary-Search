@@ -1,0 +1,20 @@
+Question patterns based on BS :
+1. Binary Search
+2. Order Agnostic BS
+3. First and Last Occurrence of an element
+4. Count of an element in a sorted array
+5. Number of times a sorted array is rotated
+6. Search in a Rotated Sorted Array
+7. Searching in nearly sorted array
+8. Floor and Ceil of an element in a sorted array
+9. Next Letter
+10. Find the position of an element in infinite sorted array
+11. Min diff element in sorted array
+12. Bitonic array max element
+13. Search in a bitonic array
+14. Search in row-wise and column-wise sorted matrix
+15. Find elements in sorted array that appears once
+16. Allocate min number of pages
+
+What gives us hint regarding the use of Binary Search (BS) in a problem? -> sorted.
+BS on answer is an advanced concept where we use BS even though array isn't sorted. In this case, we try to find the answer in a range and use BS to minimize the search space.
