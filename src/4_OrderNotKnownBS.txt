@@ -1,0 +1,4 @@
+Order Agnostic Binary Search (BS) is a variation of the standard binary search algorithm that can be applied to arrays that are sorted in either ascending or descending order. The key idea is to determine the order of the array before performing the binary search.
+We can determine the order of the array by comparing the first and last elements. If the first element is less than the last element, the array is sorted in ascending order; otherwise, it is sorted in descending order.
+
+if the array is sorted in ascending order, we can perform a standard binary search. If the array is sorted in descending order, we need to modify the binary search algorithm to account for the reversed order.
